@@ -1,8 +1,7 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/brand/wordmark-dark.png">
-    <img src="assets/brand/wordmark-light.png" alt="WASM-AD" width="360">
-  </picture>
+  <a href="https://wasmad.raskell.io">
+    <img src=".github/assets/banner.png" alt="WASM-AD, a fantasy console: A handheld whose carts are WebAssembly." width="100%">
+  </a>
 </p>
 
 <p align="center"><b>A fantasy handheld with Game Boy Advance–style hardware. Carts are WebAssembly.</b></p>
